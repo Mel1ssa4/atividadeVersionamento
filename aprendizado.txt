@@ -1,0 +1,8 @@
+Liste pelo menos 5 aprendizados sobre Git obtidos durante a atividade.
+Exemplo:
+git init (inicializa um repositório local)
+git status (Mostra)
+git config --global user.name (Define seu nome)
+git config --global user.email (Define seu email)
+1. Como inicializar um repositório.
+2. Como adicionar arquivos ao Stage.
